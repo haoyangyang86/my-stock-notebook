@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A股建仓笔记</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>我的A股建仓笔记</h1>
+        </header>
+
+        <section class="search-section">
+            <input type="text" id="stock-input" placeholder="输入股票代码 (如: 600519.SH)">
+            <button id="search-btn">查询</button>
+        </section>
+
+        <section id="result-section" class="hidden">
+            <h2 id="result-stock-name">--</h2>
+            <p>当前价格: <span id="result-current-price">--</span></p>
+            <div class="result-actions">
+                <input type="number" id="cost-price-input" placeholder="输入你的建仓价格">
+                <button id="add-btn">添加到笔记</button>
+            </div>
+        </section>
+
+        <main class="portfolio-section">
+            <h2>我的持仓</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>代码</th>
+                        <th>名称</th>
+                        <th>用户</th> <th>建仓日期</th>
+                        <th>建仓成本</th>
+                        <th>当前价</th>
+                        <th>涨跌幅</th>
+                        <th>操作</th>
+                    </tr>
+                </thead>
+                <tbody id="portfolio-body">
+                    </tbody>
+            </table>
+            <button id="refresh-all-btn">刷新所有持仓价格</button>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

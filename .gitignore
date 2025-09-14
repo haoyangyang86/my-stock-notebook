@@ -1,0 +1,11 @@
+# Dependencies
+/node_modules
+
+# Environment variables
+.env
+
+# SQLite Database
+portfolio.db
+
+# macOS specific
+.DS_Store
